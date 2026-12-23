@@ -1,0 +1,9 @@
+numpy
+scipy
+torch
+sentence-transformers
+datasets
+transformers
+matplotlib
+pillow
+pytest

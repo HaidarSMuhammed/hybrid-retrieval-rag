@@ -1,0 +1,230 @@
+{
+ "mean_ndcg@10": {
+  "bm25": 0.6636846320595476,
+  "dense": 0.6450816521455776,
+  "fused": 0.7268383728753891
+ },
+ "counts": {
+  "better": 30,
+  "same": 222,
+  "worse": 48
+ },
+ "examples": [
+  {
+   "kind": "better",
+   "claim_id": "619",
+   "claim": "Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.",
+   "columns": {
+    "bm25": [
+     1229,
+     1211,
+     1721,
+     4415,
+     3027,
+     3155,
+     247,
+     5176,
+     2982,
+     5013
+    ],
+    "dense": [
+     1842,
+     988,
+     3345,
+     1172,
+     3008,
+     630,
+     4298,
+     3774,
+     979,
+     2960
+    ],
+    "fused": [
+     1229,
+     1721,
+     3774,
+     3345,
+     1172,
+     3714,
+     3111,
+     5176,
+     3008,
+     5013
+    ]
+   },
+   "ndcg": {
+    "bm25": 0.0,
+    "dense": 0.0,
+    "fused": 0.20438239758848611
+   },
+   "gold": [
+    472,
+    3111
+   ],
+   "titles": {
+    "3714": "Pulmonary vascular lesions in end-stage idiopathic pulmonary fibrosis: Histopathologic study on lung explant specimens and correlations with pulmonary hemodynamics.",
+    "2960": "Chemosensitivity profile assay of circulating cancer cells: prognostic and predictive value in epithelial tumors.",
+    "3345": "Ly6Chi monocytes direct alternatively activated profibrotic macrophage regulation of lung fibrosis.",
+    "1172": "History of chronic comorbidity and risk of chemotherapy-induced febrile neutropenia in cancer patients not receiving G-CSF prophylaxis.",
+    "5013": "Metformin reverses established lung fibrosis in a bleomycin model",
+    "2982": "Effects of risedronate treatment on vertebral and nonvertebral fractures in women with postmenopausal osteoporosis: a randomized controlled trial. Vertebral Efficacy With Risedronate Therapy (VERT) Study Group.",
+    "3111": "Inhibition of Hedgehog signaling enhances delivery of chemotherapy in a mouse model of pancreatic cancer.",
+    "1842": "Fibroblast heterogeneity in the cancer wound",
+    "5176": "Comparisons between different polychemotherapy regimens for early breast cancer: meta-analyses of long-term outcome among 100,000 women in 123 randomised trials.",
+    "1721": "Subsequent chemotherapy reverses acquired tyrosine kinase inhibitor resistance and restores response to tyrosine kinase inhibitor in advanced non-small-cell lung cancer",
+    "1211": "Effects of PCSK9 Inhibition With Alirocumab on Lipoprotein Metabolism in Healthy Humans",
+    "3774": "Treatment-related mortality with bevacizumab in cancer patients: a meta-analysis.",
+    "4415": "Association of cystic fibrosis with abnormalities in fatty acid metabolism.",
+    "3008": "Circulating tumor cells: a useful predictor of treatment efficacy in metastatic breast cancer.",
+    "4298": "Alteration of the Antitumor Immune Response by Cancer-Associated Fibroblasts",
+    "1229": "Cell and molecular mechanisms of insulin-induced angiogenesis",
+    "3027": "Pathophysiology of obstructive nephropathy in the newborn.",
+    "3155": "An IL-13 inhibitor blocks the development of hepatic fibrosis during a T-helper type 2-dominated inflammatory response.",
+    "979": "Focal adhesion kinase links mechanical force to skin fibrosis via inflammatory signaling",
+    "988": "The shunt problem: control of functional shunting in normal and tumour vasculature",
+    "630": "Cancer-Associated Fibroblasts Neutralize the Anti-tumor Effect of CSF1 Receptor Blockade by Inducing PMN-MDSC Infiltration of Tumors.",
+    "247": "Prognostic importance of 6-mercaptopurine dose intensity in acute lymphoblastic leukemia."
+   }
+  },
+  {
+   "kind": "same",
+   "claim_id": "702",
+   "claim": "Localization of PIN1 in the roots of Arabidopsis does not require VPS9a",
+   "columns": {
+    "bm25": [
+     2638,
+     4630,
+     769,
+     2987,
+     3048,
+     242,
+     5039,
+     2826,
+     4438,
+     2643
+    ],
+    "dense": [
+     2638,
+     769,
+     4630,
+     2456,
+     302,
+     1789,
+     2407,
+     2987,
+     4636,
+     82
+    ],
+    "fused": [
+     2638,
+     769,
+     4630,
+     2987,
+     2456,
+     302,
+     242,
+     3048,
+     1789,
+     82
+    ]
+   },
+   "ndcg": {
+    "bm25": 0.5,
+    "dense": 0.6309297535714575,
+    "fused": 0.6309297535714575
+   },
+   "gold": [
+    769
+   ],
+   "titles": {
+    "769": "Generation of cell polarity in plants links endocytosis, auxin distribution and cell fate decisions",
+    "2407": "Functional Consequences of Splicing of the Antisense Transcript COOLAIR on FLC Transcription",
+    "3048": "The WUSCHEL-related homeobox gene WOX11 is required to activate shoot-borne crown root development in rice.",
+    "2826": "Noise and interlocking signaling pathways promote distinct transcription factor dynamics in response to different stresses",
+    "2987": "The rice FISH BONE gene encodes a tryptophan aminotransferase, which affects pleiotropic auxin-related processes.",
+    "2638": "Local, Efflux-Dependent Auxin Gradients as a Common Module for Plant Organ Formation",
+    "5039": "ROS-induced R loops trigger a transcription-coupled but BRCA1/2-independent homologous recombination pathway through CSB",
+    "302": "The VTI family of SNARE proteins is necessary for plant viability and mediates different protein transport pathways.",
+    "242": "The Arabidopsis Chromatin-Modifying Nuclear siRNA Pathway Involves a Nucleolar RNA Processing Center",
+    "2643": "Genome-Wide Dynamics of Htz1, a Histone H2A Variant that Poises Repressed/Basal Promoters for Activation through Histone Loss",
+    "82": "Uridylation of miRNAs by HEN1 SUPPRESSOR1 in Arabidopsis",
+    "4630": "A molecular framework for plant regeneration.",
+    "4438": "CLIP-170 interacts with dynactin complex and the APC-binding protein EB1 by different mechanisms.",
+    "2456": "Identification of an allele of VAM3/SYP22 that confers a semi-dwarf phenotype in Arabidopsis thaliana.",
+    "4636": "Identification of the conserved serine/threonine residues important for gibberellin-sensitivity of Arabidopsis RGL2 protein.",
+    "1789": "TAA1-Mediated Auxin Biosynthesis Is Essential for Hormone Crosstalk and Plant Development"
+   }
+  },
+  {
+   "kind": "worse",
+   "claim_id": "768",
+   "claim": "Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).",
+   "columns": {
+    "bm25": [
+     2941,
+     247,
+     1186,
+     513,
+     2544,
+     1652,
+     2249,
+     5098,
+     75,
+     3873
+    ],
+    "dense": [
+     2941,
+     584,
+     4316,
+     2025,
+     2068,
+     2022,
+     4406,
+     247,
+     4493,
+     3902
+    ],
+    "fused": [
+     2941,
+     247,
+     5098,
+     584,
+     1186,
+     4316,
+     2025,
+     2068,
+     2022,
+     4406
+    ]
+   },
+   "ndcg": {
+    "bm25": 0.5,
+    "dense": 0.0,
+    "fused": 0.38685280723454163
+   },
+   "gold": [
+    1186
+   ],
+   "titles": {
+    "513": "Histone Variant H2A.Z Marks the 5\u2032 Ends of Both Active and Inactive Genes in Euchromatin",
+    "1186": "Activating mutations in the NT5C2 nucleotidase gene drive chemotherapy resistance in relapsed ALL",
+    "3873": "CtBP3/BARS drives membrane fission in dynamin-independent transport pathways",
+    "2022": "Adverse effects of excessive consumption of amino acids.",
+    "584": "Generation and characterization of methyl-lysine histone antibodies.",
+    "2249": "Histone structure and nucleosome stability.",
+    "5098": "Variables Affecting Kinetics of Minimal Residual Disease Clearance in Children with Lymphoblastic Leukaemia; Results of the United Kingdom Medical Research Council (UK MRC) Protocols ALL97, ALL97/99 and ALL2003.",
+    "75": "Histones are incorporated in trans during reassembly of the yeast PHO5 promoter.",
+    "2025": "Post-prenylation-processing enzymes as new targets in oncogenesis",
+    "4493": "T-cell activation.",
+    "2544": "Variant Histone H2A.Z Is Globally Localized to the Promoters of Inactive Yeast Genes and Regulates Nucleosome Positioning",
+    "1652": "The Translation Initiation Factor 3f (eIF3f) Exhibits a Deubiquitinase Activity Regulating Notch Activation",
+    "2068": "Selective inhibition of Ras-dependent cell growth by farnesylthiosalisylic acid.",
+    "4406": "A conserved modified wobble nucleoside (mcm5s2U) in lysyl-tRNA is required for viability in yeast.",
+    "247": "Prognostic importance of 6-mercaptopurine dose intensity in acute lymphoblastic leukemia.",
+    "4316": "Threonine as a carbon source for Escherichia coli.",
+    "2941": "A common missense variant in NUDT15 confers susceptibility to thiopurine-induced leukopenia",
+    "3902": "[Pharmacokinetics and biotransformation of the antimycotic drug ciclopiroxolamine in animals and man after topical and systemic administration]."
+   }
+  }
+ ]
+}
